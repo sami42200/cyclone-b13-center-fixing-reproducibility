@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.tmp
+/kaggle/
+tc_full_rebuild_v1/
+tc_b13_expansion_v1/
+*.part???
+crops_*.npy
+*.pth
+*.pt

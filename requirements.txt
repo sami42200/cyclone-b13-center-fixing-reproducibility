@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+pyproj
+scikit-learn
+joblib
+matplotlib
+torch
+torchvision
+h5py
+opencv-python
+requests
+satpy==0.60.0
+kagglehub
