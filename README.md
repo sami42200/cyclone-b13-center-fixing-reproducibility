@@ -24,6 +24,7 @@ Numbers above are transcribed from the supplied manuscript. The 20,000-draw pair
 | `01_restore_checkpoint.py` through `08_prior_exact_time_comparison.py` | Verbatim source extracted from notebook cells 108, 109, 110, 111, 112, 113, 115, and 116. They expect the original Kaggle mounts, prior artifacts, and possibly GPU; execute them in stage order only in an appropriately prepared Kaggle session. |
 | `replay_paired_results.py` | Standalone verification of Table 2 from the actual frame-level prediction CSV. Validates 276 distinct exact-time frames, 59 WP/33 AU storms, and three frames per storm. |
 | `DATA_STATUS.md` | Exact saved outputs needed and their current availability in this repository. |
+| `data/independent_b13_60_frames/` | Original Kaggle CSV and JSON records for a **separate earlier** frozen 20-storm, 60-frame independent-source check (120 seed-level prediction rows). Includes case list, exact-time provenance, paired per-storm records, protocol, summary, and SHA-256 hashes. It is not the expanded 276-frame manuscript test. |
 
 ## Reproduce the paired analysis
 
@@ -38,6 +39,10 @@ The prediction CSV schema includes `manifest_index`, `basin`, `storm`, `slot`, `
 The primary comparison contrasts **complete fitted methods**. Although the nonlinear comparator uses the same numerical history features, the architectures and training procedures differ; this does not isolate the causal contribution of infrared pixels. The submitted manuscript acknowledges this limitation. A controlled experiment should train matched architectures and budgets on the same split, then compare real B13 inputs with a history-only/no-image or shuffled-image arm, freezing the model-selection rules before test evaluation. Merely publishing code or these aggregate tables does not resolve this concern.
 
 The notebook reports a separate validation crop-placement diagnostic (prior, oracle, opposite shifts) and earlier smaller B13 evaluations. Those are distinct from the expanded 276-frame test; do not merge their estimates.
+
+### Available independent-source records
+
+The `data/independent_b13_60_frames` files were downloaded from the author's Kaggle dataset `soumyadeep142/cyclone-independent-test-101987a7181572bb` on 12 December 2026. `frozen_sample.csv` has 60 cases (10 storms per basin, three frames per storm); `predictions.csv` has two seed rows for each case. All 60 `source_provenance.csv` offsets are recorded as zero minutes. The original Kaggle archive SHA-256 was `b279ac42039ff11e92e9c1097029cafdc91529174fca5ec343aaa2242d4f982a`; file-level hashes are in `SHA256SUMS.txt`. The crop array and large Kaggle upload manifest are omitted: they are not needed to inspect the paired tabular records, and the array contains derived source imagery. This archive has different selection, estimands, and sample size from the manuscript's 276-frame Table 2.
 
 ## Data citation and sharing
 

@@ -1,6 +1,6 @@
 # Availability and verification status (12 December 2026)
 
-This repository contains the author-supplied eight-page PDF, original 119-cell Kaggle notebook, extracted expanded-study stage code, and a paired-results replay script. The notebook outputs show that Stage 5 wrote 276 predictions, but **the CSV bytes are not embedded in the notebook and have not been supplied or retrieved for this repository**. The Kaggle result and study checkpoint datasets referenced in the notebook were created as private datasets. Their URLs do not constitute public evidence.
+This repository contains the author-supplied eight-page PDF, original 119-cell Kaggle notebook, extracted expanded-study stage code, and a paired-results replay script. The notebook outputs show that Stage 5 wrote 276 predictions, but **the CSV bytes are not embedded in the notebook and have not been retrieved for this repository**. The Kaggle notebook currently has zero saved versions and its draft session is off. A separate earlier 60-frame independent-source experiment is available in `data/independent_b13_60_frames/`; its 120 seed-level prediction rows and provenance do not verify the manuscript's Table 2. The Kaggle study checkpoint and result datasets were created as private datasets; their URLs do not constitute public evidence.
 
 | Artifact | Expected path in original Kaggle run | In this repository? | Needed for |
 | --- | --- | --- | --- |
