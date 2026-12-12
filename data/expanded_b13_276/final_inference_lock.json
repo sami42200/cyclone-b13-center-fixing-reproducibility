@@ -1,0 +1,49 @@
+{
+  "analysis_plan_sha256": "bdbcff736cc7d5995166942319578153923806fc17a076de4ab9509903674d0d",
+  "case_list_sha256": "d91f979fa03e7ace1d656580483e3992d40905f21e412b9cb0eb09b582ac773f",
+  "cnn_checkpoint_sha256": {
+    "123": "a97ad1fd18f89fd4e1e4d176a0d0e6a369b03ea93dc8b5f4720ebbe52253631e",
+    "42": "4ddca649ac77259babbb187107e7c814d63fa5986c4e5f7f356a5cdc7b4be8bd"
+  },
+  "crop_code_sha256": "79aa05a72006231bdfc30c7c0d368cd523ef45cbdeb39377e0eadd30ae84b530",
+  "manifest_sha256": "f66c11ce079b497d7f073436816796520fb7175d6da69df7aa556d25136f2b51",
+  "reference_limits_K": {
+    "mae": 0.15,
+    "p95": 0.3
+  },
+  "reference_parity_csv_sha256": "ea3c4e22b175fd5593d887ff0a2d820dd8395e58e8f8fd29f0ec99657ade850c",
+  "reference_provenance": {
+    "AU": {
+      "manifest_index": 4044,
+      "reference_crop": "AU-201726_4044_B13_prior_centred.npy",
+      "reference_crop_sha256": "7131e0071d9e04d298c2b243c4271f2d0dec95a905d1d90104201d9f3af11624",
+      "source_files": {
+        "HS_H08_20170404_1800_B13_FLDK_R20_S0101.DAT.bz2": "162cf771671436ee3eab287bbab1a2dd4f7ca645896140fa81e1382f1b3ee1b7"
+      }
+    },
+    "WP": {
+      "manifest_index": 18824,
+      "reference_crop": "WP-201705_18824_B13_prior_centred.npy",
+      "reference_crop_sha256": "5739681b6bd0ac14b883313d3502d93a8cbfd7c9524e86cd629cd1cd397c9c49",
+      "source_files": {
+        "HS_H08_20170719_1800_B13_FLDK_R20_S0101.DAT.bz2": "3703ba184f71d195ee9ec967f3f097c1184a599a57efb988b3faf0d2bac2abfa"
+      }
+    }
+  },
+  "ridge_sha256": "ac161a8f4bf2f651748fd7ab33e2033a1bf1115215644d85ab2868e62e48261c",
+  "stage3_validation_receipt_sha256": "237ce3db1fd1028a60d7acfb1488e58dfbd8b39697071eca5121e278650415f2",
+  "status": "Frozen cases, model artifacts and verified B13 crop implementation",
+  "valid_mask_sha256": "cfc2b7712f4f3874de2707851aa7a3e65db6efdacd206bb8d0b7bb6c6a6ce6e0",
+  "validated_model_artifact_sha256": {
+    "cnn_numeric_preprocessing.joblib": "384fa625da5697e5f367e444e99727d5fb0489e8f8be5148431839212e0a1247",
+    "inference_core.py": "4f7d00d4355adb30031aa6a408f795165ab1779ef461f2c2b53815d41017ecc5",
+    "nonlinear_image_free.joblib": "1c9521dcdf0802cbf9badcbe76779278e9581cc741cc7bb612e666aacf8209d7",
+    "nonlinear_validation_grid.csv": "0cc44f16d6dcd5d488edc3d11a7dec824ef56fd22bc9ecbb933d450ae6e7e30e"
+  },
+  "versions": {
+    "numpy": "2.1.3",
+    "pyproj": "3.8.0",
+    "satpy": "0.60.0",
+    "torch": "2.11.0+cu130"
+  }
+}

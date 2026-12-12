@@ -1,0 +1,100 @@
+{
+  "analysis": {
+    "candidate": "Ridge plus basin-weighted mean EN residual of seeds 42 and 123",
+    "correction_weights": {
+      "AU": 0.5,
+      "WP": 0.75
+    },
+    "direct_correction_comparator": "Frozen Ridge",
+    "endpoint": "WGS84 geodesic error; comparator minus candidate in km; mean within storm, then equal weight across storms within basin",
+    "minimum_exact_frames_per_storm": 2,
+    "other_comparators": [
+      "Motion prior",
+      "Persistence if supported by verified history"
+    ],
+    "paired_bootstrap": {
+      "ci": 0.95,
+      "draws": 20000,
+      "seed": 20261206,
+      "unit": "storm"
+    },
+    "primary_comparator": "Nonlinear image-free baseline using the same predictors as Ridge",
+    "primary_region": "WP",
+    "primary_scan_rule": "Exact nominal UTC B13 scan, complete and passing crop QC",
+    "secondary_region": "AU",
+    "sensitivities": [
+      "Restrict to storms with all three exact frames",
+      "Separate nearby-scan run: exact, then -10, then +10 minutes",
+      "Report individual seeds separately"
+    ]
+  },
+  "case_list_sha256": "d91f979fa03e7ace1d656580483e3992d40905f21e412b9cb0eb09b582ac773f",
+  "checkpoint_sha256": {
+    "123": "a97ad1fd18f89fd4e1e4d176a0d0e6a369b03ea93dc8b5f4720ebbe52253631e",
+    "42": "4ddca649ac77259babbb187107e7c814d63fa5986c4e5f7f356a5cdc7b4be8bd"
+  },
+  "crop": {
+    "center": "Frozen retrospective motion prior",
+    "coordinates": "WGS84 geodesic east/north grid, north up",
+    "model_input": "2x2 average pooling to 128x128; clip 170\u2013300 K; normalize (K-170)/130",
+    "sample_grid": [
+      256,
+      256
+    ],
+    "sample_method": "Bilinear sampling in source image, align_corners=True",
+    "width_m": 1250000
+  },
+  "dates_utc": {
+    "start_inclusive": "2020-01-01T00:00:00Z",
+    "stop_exclusive": "2022-12-01T00:00:00Z"
+  },
+  "exposure": "Earlier B13 storms excluded by basin and storm ID. Original archive scoring ledger unavailable at freeze. Prior archive exposure unresolved.",
+  "inference_gate": "Replay saved validation scores, finish validation-only baseline selection, verify the crop implementation, and write a separate final inference lock containing fitted artifact hashes and code hashes before scoring test cases.",
+  "manifest_sha256": "f66c11ce079b497d7f073436816796520fb7175d6da69df7aa556d25136f2b51",
+  "nonlinear_baseline": {
+    "estimator": "HistGradientBoostingRegressor, separate east/north targets",
+    "feature_source": "Identical numeric input columns to frozen Ridge",
+    "fit_split": "train only",
+    "fixed_params": {
+      "early_stopping": false,
+      "learning_rate": 0.05,
+      "loss": "squared_error",
+      "max_iter": 300,
+      "min_samples_leaf": 20,
+      "random_state": 20261206
+    },
+    "grid": {
+      "l2_regularization": [
+        0.0,
+        1.0
+      ],
+      "max_leaf_nodes": [
+        7,
+        15,
+        31
+      ]
+    },
+    "select_split": "validation only",
+    "selection_metric": "Lowest equal-basin mean of storm-mean WGS84 errors",
+    "tie_break": "Smaller max_leaf_nodes, then larger l2_regularization"
+  },
+  "previous_b13_protocol_sha256": "6d78cc97ce01287091557c67080756c2e0d9613cfb3624178ef2e302dcf6db7e",
+  "previous_b13_sample_sha256": "101987a7181572bb31edc225d04b94135681d1868f8672e8d497188f843c82c6",
+  "ridge_sha256": "ac161a8f4bf2f651748fd7ab33e2033a1bf1115215644d85ab2868e62e48261c",
+  "selection": {
+    "eligibility": "Rebuilt archive-valid mask, recognized H8 token, finite motion prior",
+    "frame_replacement": "None. Keep missing and rejected case IDs in the disposition log.",
+    "frames_per_storm": 3,
+    "frames_planned": 276,
+    "partition": "test",
+    "rule": "All eligible storms; three distinct rows nearest 25/50/75% time ranks",
+    "sensor": "Himawari-8 AHI B13 full disk",
+    "storm_counts": {
+      "AU": 33,
+      "WP": 59
+    }
+  },
+  "status": "Locally frozen retrospective case list and analysis plan",
+  "valid_mask_sha256": "cfc2b7712f4f3874de2707851aa7a3e65db6efdacd206bb8d0b7bb6c6a6ce6e0",
+  "version": "tc_b13_expansion_v1"
+}

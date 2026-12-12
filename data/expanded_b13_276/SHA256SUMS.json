@@ -1,0 +1,10 @@
+{
+  "b13_acquisition/b13_crop_status.csv": "ab89624cd8ed7211000889100e3b651815757f581bd15101fd78feaae34609f9",
+  "final_inference_lock.json": "d3cdc17e47eb014d85ae471a2b94afc0f1a75cef4d6639ab51df74f60c500801",
+  "frozen_analysis_plan.json": "bdbcff736cc7d5995166942319578153923806fc17a076de4ab9509903674d0d",
+  "frozen_cases.csv": "d91f979fa03e7ace1d656580483e3992d40905f21e412b9cb0eb09b582ac773f",
+  "stage5_b13_test/comparison_summary.csv": "bf5781091a78eb08d4173d158b14032ad698067356b69919dcf7a6fe12791576",
+  "stage5_b13_test/paired_storm_results.csv": "a310b051e8ba931a4342db5b4bd2f2acf6ff0ed34740763ddf897a444b003721",
+  "stage5_b13_test/test_predictions.csv": "772a425b39481d5a9acee8e6f6cd7d1b29a34ba9b09097c64312e4744ef46a84",
+  "validated_models/stage3_validation_receipt.json": "237ce3db1fd1028a60d7acfb1488e58dfbd8b39697071eca5121e278650415f2"
+}
