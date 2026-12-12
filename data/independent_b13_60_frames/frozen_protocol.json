@@ -1,0 +1,23 @@
+{
+  "base_dataset": "soumyadeep142/cyclone-study-checkpoint-253f40ea9d4442d4",
+  "base_manifest_sha256": "f66c11ce079b497d7f073436816796520fb7175d6da69df7aa556d25136f2b51",
+  "checkpoint_sha256": {
+    "123": "a97ad1fd18f89fd4e1e4d176a0d0e6a369b03ea93dc8b5f4720ebbe52253631e",
+    "42": "4ddca649ac77259babbb187107e7c814d63fa5986c4e5f7f356a5cdc7b4be8bd"
+  },
+  "crop_center": "motion prior only",
+  "primary_band": "B13",
+  "primary_metric": "Mean independent B13 centre-error gain over Ridge, first averaged within each storm",
+  "sample_sha256": "101987a7181572bb31edc225d04b94135681d1868f8672e8d497188f843c82c6",
+  "secondary_metric": "Independent B13 centre error minus archive centre error",
+  "seeds": [
+    42,
+    123
+  ],
+  "selection": "Ten HMW8 test storms per basin, three evenly spaced eligible frames per storm, chosen before scoring",
+  "weights": {
+    "AU": 0.5,
+    "WP": 0.75
+  },
+  "years": "2020 through November 2022"
+}

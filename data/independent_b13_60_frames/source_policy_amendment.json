@@ -1,0 +1,11 @@
+{
+  "fallback_order_minutes": [
+    0,
+    -10,
+    10
+  ],
+  "reason": "A previously selected 2020 B13 slot is absent in NOAA archive",
+  "reporting": "record source offset for every image and tabulate exact-only results",
+  "sample_sha256": "101987a7181572bb31edc225d04b94135681d1868f8672e8d497188f843c82c6",
+  "source_policy": "exact B13 scan; otherwise nearest complete scan within 10 minutes"
+}
